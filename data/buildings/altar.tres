@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="BuildingDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/building_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "altar"
+display_name = "Алтарь"
+cost_gold = 160
+cost_ore = 30
+build_time = 12.0
+hp_bonus = 0.0
+income_gold = 0.0
+income_ore = 0.0
+hire_type = "necromancer"
+cap_add = 12
+max_level = 3
+race_limit = 3

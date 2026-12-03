@@ -1,0 +1,88 @@
+---
+title: Серная раса (Пепельный Завет) — юниты и здания
+---
+classDiagram
+    direction LR
+    class Sulfur {
+        <<race>>
+        +ветвь : серная
+        +фракция : Пепельный Завет
+        +метаболизм : анаэробный серный
+        +форма : низкая, массивная
+        +материал : минерализованная ткань
+        +производство : химические камеры
+        +защита : химия / коррозия
+        +силуэт : вулканический организм
+    }
+    note for Sulfur "Архитектура: низкие, тяжёлые, термостойкие сооружения,<br>словно выращенные из минерализованной ткани.<br>Единый язык: strong low-poly, 1500–3000 полигонов крупные здания,<br>1000–2000 оборонительные, 500–1000 юниты, видимые фасетки,<br>flat-shading, минимум микродеталей, без фотореализма."
+    %% Внешность строго по master-изображению (out/concepts/masters/sulfur.png)
+    note for Sulfur "MASTER LOOK: MINIMALISM FIRST - very low polygon count, large clean flat facets,<br>flat shading, only two simple materials, strong readable silhouette,<br>no micro-detail, no textures, no ornaments beyond the reference.<br>Appearance exactly as in the master image: broad heavy hulking humanoid<br>in layered ash-grey charcoal obsidian rock armor; smooth domed helmet<br>with dark face slit and faint red mouth glow; rounded muted-violet gem nodules<br>studded on helmet, shoulders, chest and forearms; thin curved grey vent spikes<br>on shoulders and back; tattered grey cloth strips hanging from the waist;<br>short thick legs and massive blocky feet; palette only ash-grey and muted violet;<br>plain cream background."
+
+    %% Юниты: ролевой набор (пехота / осадный / артиллерия / защитник)
+    class SulfInfantry {
+        <<unit>>
+        +роль : пехота
+        +полигоны : 500–1000
+    }
+    class SulfSiege {
+        <<unit>>
+        +роль : осадный
+        +полигоны : 500–1000
+    }
+    class SulfArtillery {
+        <<unit>>
+        +роль : дальний бой / хим. артиллерия
+        +полигоны : 500–1000
+    }
+    class SulfDefender {
+        <<unit>>
+        +роль : спец / тяжёлый защитник
+        +полигоны : 500–1000
+    }
+    note for SulfInfantry "Alien infantry organism evolved on a sulfur-rich volcanic planet, carbon-water based biology,<br>anaerobic sulfur metabolism, dense compact body, four short powerful limbs,<br>thick corrosive-resistant biological tissue,<br>layered mineral-organic plates protecting vital organs,<br>several protected breathing openings, natural chemical defense organs,<br>no humanoid anatomy, no insect appearance, no mechanical components.<br>Strong low-poly game art, approximately 500–1000 polygons, large angular organic forms,<br>broad polygonal surfaces, clearly visible flat facets, simplified geometry,<br>minimal surface detail, no photorealism, no realistic skin,<br>stylized but scientifically plausible alien organism, compact heavy RTS silhouette,<br>full body, isolated clean background."
+    note for SulfSiege "Huge slow alien siege organism evolved on a sulfur-rich volcanic world,<br>carbon-water based biology, anaerobic sulfur metabolism, extremely dense mineralized body,<br>six massive supporting limbs, enormous rear chemical chamber, thick biological armor,<br>large frontal organ capable of releasing high-pressure corrosive chemical projectiles,<br>heat-resistant tissues, no mechanical technology, no artificial weapon,<br>believable biological evolution.<br>Strong low-poly game art, approximately 500–1000 polygons,<br>massive geometric anatomical structures, oversized body, clearly visible polygon facets,<br>flat shading, simplified forms, minimal micro-detail, no photorealism, no machinery,<br>stylized physically plausible alien biology, enormous readable RTS siege silhouette,<br>full body, isolated clean background."
+    note for SulfArtillery "Alien artillery organism from a sulfur-rich volcanic planet, carbon-water based biology,<br>anaerobic sulfur metabolism, squat armored body, multiple short stabilizing limbs,<br>enormous dorsal chemical sacs,<br>specialized internal organs producing unstable sulfur compounds,<br>long biological launch structure emerging from the upper body,<br>designed to attack from long range, thick heat-resistant tissue,<br>no technological weapon, no mechanical parts.<br>Strong low-poly game art, approximately 500–1000 polygons, bold geometric shapes,<br>large biological volumes, clearly visible polygon facets, flat-shaded surfaces,<br>minimal detail, no photorealism, no sci-fi machinery,<br>scientifically plausible alien organism, distinctive long-range RTS silhouette,<br>full body, isolated clean background."
+    note for SulfDefender "Massive defensive alien organism evolved in a chemically aggressive sulfur atmosphere,<br>carbon-water based biology, anaerobic metabolism,<br>extremely thick mineral-organic outer tissues, low wide body,<br>eight short supporting limbs, overlapping biological plates, protected sensory organs,<br>central vital core deeply buried inside the body, natural chemical deterrent glands,<br>evolved to withstand prolonged attacks, no humanoid anatomy, no mechanical armor.<br>Strong low-poly game art, approximately 500–1000 polygons, extremely large angular plates,<br>simple massive geometric forms, visible polygon facets, flat-shaded appearance,<br>minimal micro-detail, no photorealism, no machinery, physically plausible alien biology,<br>fortress-like RTS silhouette, full body, isolated clean background."
+
+    %% Здания: собственная архитектура, не увеличенные юниты
+    class SulfProduction {
+        <<building>>
+        +роль : производство
+        +полигоны : 1500–3000
+    }
+    class SulfDefense {
+        <<building>>
+        +роль : оборона
+        +полигоны : 1000–2000
+    }
+    note for SulfProduction "Massive biological industrial structure evolved on a sulfur-rich volcanic world,<br>carbon-water based life, anaerobic sulfur metabolism,<br>enormous low-profile organic factory, thick mineral-organic walls,<br>several large chemical reaction chambers, sulfur-rich biological sacs,<br>heat-resistant tissues, volcanic vents releasing controlled gases,<br>heavy structural supports embedded into the ground,<br>organisms growing inside incubation chambers,<br>no mechanical machinery, no metal factory, no human architecture,<br>believable alien biological engineering.<br>Strong low-poly game art, approximately 1500–3000 polygons, massive angular forms,<br>thick polygonal surfaces, visible flat facets, simplified geometry, minimal micro-detail,<br>no photorealism, no conventional industrial architecture,<br>stylized scientifically plausible alien structure,<br>heavy distinctive RTS production building silhouette, full structure visible, isolated clean background."
+    note for SulfDefense "Heavy alien biological defensive structure from a sulfur-rich volcanic planet,<br>low wide fortress-like organism, dense mineralized tissues,<br>thick overlapping sulfur-resistant plates, several protected chemical organs,<br>central defensive opening,<br>specialized chambers capable of spraying corrosive sulfur compounds,<br>short massive supporting structures anchored deep into volcanic soil,<br>heat-resistant biological material,<br>no mechanical weapons, no metal tower, no human architecture.<br>Strong low-poly game art, approximately 1000–2000 polygons, large heavy geometric masses,<br>thick angular plates, clearly visible polygon facets, flat-shaded appearance,<br>minimal surface detail, no photorealism, no machinery,<br>scientifically plausible alien biology, intimidating low-profile RTS defensive structure,<br>full structure, isolated clean background."
+
+    %% Задел: слой 3–4 дополнительных зданий (промты будут добавлены позже)
+    class SulfResource {
+        <<planned>>
+        +роль : ресурсное
+    }
+    class SulfIncubator {
+        <<planned>>
+        +роль : казарма / инкубатор
+    }
+    class SulfTech {
+        <<planned>>
+        +роль : технологический центр
+    }
+    class SulfCommand {
+        <<planned>>
+        +роль : главное / командный центр
+    }
+
+    Sulfur *-- SulfInfantry
+    Sulfur *-- SulfSiege
+    Sulfur *-- SulfArtillery
+    Sulfur *-- SulfDefender
+    Sulfur *-- SulfProduction
+    Sulfur *-- SulfDefense
+    Sulfur *-- SulfResource
+    Sulfur *-- SulfIncubator
+    Sulfur *-- SulfTech
+    Sulfur *-- SulfCommand

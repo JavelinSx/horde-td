@@ -1,0 +1,61 @@
+{
+	"schema_version": 1,
+	"races": {
+		"iron": {
+			"faction": 0,
+			"units": {
+				"infantry": {"display_name": "Железная пехота", "hp": 80, "dmg": 9, "speed": 5, "cost": 9, "hire_time": 2, "counter_class": 0, "size": 0.95},
+				"tank": {"display_name": "Железный танк", "hp": 220, "dmg": 14, "speed": 3.5, "cost": 28, "hire_time": 5, "counter_class": 0, "size": 1.35},
+				"magnetic": {"display_name": "Магнитный боец", "hp": 70, "dmg": 12, "speed": 5, "range": 12, "attack_cooldown": 1.4, "cost": 20, "hire_time": 4, "counter_class": 2, "size": 1.0, "splash_radius": 1.5},
+				"siege": {"display_name": "Осадный гигант", "hp": 260, "dmg": 26, "speed": 2.5, "range": 18, "attack_cooldown": 3, "cost": 36, "hire_time": 6, "counter_class": 1, "size": 1.6, "siege": true}
+			},
+			"buildings": {
+				"production": {"display_name": "Минерализованный инкубатор", "cost_gold": 120, "cost_ore": 30, "build_time": 12, "hp_bonus": 40, "income_ore": 0.4, "cap_add": 20},
+				"defense": {"display_name": "Магнитная твердыня", "cost_gold": 90, "cost_ore": 20, "build_time": 8, "hp_bonus": 80}
+			},
+			"planned": ["resource", "incubator", "tech", "command"]
+		},
+		"hydrogen": {
+			"faction": 1,
+			"units": {
+				"infantry": {"display_name": "Роевая пехота", "hp": 65, "dmg": 7, "speed": 6, "cost": 9, "hire_time": 2, "counter_class": 0, "size": 0.85},
+				"regenerator": {"display_name": "Регенератор роя", "hp": 80, "dmg": 4, "speed": 5.5, "cost": 14, "hire_time": 4, "counter_class": 0, "size": 1.1},
+				"scout": {"display_name": "Разведчик роя", "hp": 35, "dmg": 4, "speed": 11, "range": 10, "cost": 10, "hire_time": 2, "counter_class": 3, "size": 0.7},
+				"heavy": {"display_name": "Живучий танк роя", "hp": 160, "dmg": 10, "speed": 4.5, "cost": 22, "hire_time": 4.5, "counter_class": 0, "size": 1.25}
+			},
+			"buildings": {
+				"production": {"display_name": "Резервуарный инкубатор", "cost_gold": 110, "cost_ore": 25, "build_time": 12, "hp_bonus": 40, "income_ore": 0.4, "cap_add": 20},
+				"defense": {"display_name": "Мембранный редут", "cost_gold": 85, "cost_ore": 20, "build_time": 8, "hp_bonus": 70}
+			},
+			"planned": ["resource", "incubator", "tech", "command"]
+		},
+		"oxygen": {
+			"faction": 2,
+			"units": {
+				"infantry": {"display_name": "Племенная пехота", "hp": 50, "dmg": 5, "speed": 9, "attack_cooldown": 0.7, "cost": 9, "hire_time": 2, "counter_class": 0, "size": 0.8},
+				"heavy": {"display_name": "Тяжёлый боец племени", "hp": 140, "dmg": 12, "speed": 6.5, "cost": 20, "hire_time": 4, "counter_class": 0, "size": 1.25},
+				"ranged": {"display_name": "Охотник племени", "hp": 40, "dmg": 7, "speed": 8, "range": 14, "attack_cooldown": 1.2, "cost": 12, "hire_time": 2.5, "counter_class": 2, "size": 0.85},
+				"assault": {"display_name": "Штурмовик племени", "hp": 50, "dmg": 9, "speed": 12, "cost": 14, "hire_time": 2.5, "counter_class": 3, "size": 0.9}
+			},
+			"buildings": {
+				"production": {"display_name": "Органическая фабрика", "cost_gold": 100, "cost_ore": 25, "build_time": 10, "hp_bonus": 30, "income_ore": 0.4, "cap_add": 20},
+				"defense": {"display_name": "Костяной редут", "cost_gold": 80, "cost_ore": 15, "build_time": 7, "hp_bonus": 70}
+			},
+			"planned": ["resource", "incubator", "tech", "command"]
+		},
+		"sulfur": {
+			"faction": 3,
+			"units": {
+				"infantry": {"display_name": "Пехота Завета", "hp": 70, "dmg": 8, "speed": 4.5, "cost": 9, "hire_time": 2, "counter_class": 0, "size": 0.95},
+				"siege": {"display_name": "Осадный Завета", "hp": 160, "dmg": 20, "speed": 3, "range": 16, "attack_cooldown": 2.6, "cost": 30, "hire_time": 5.5, "counter_class": 1, "size": 1.45, "siege": true},
+				"artillery": {"display_name": "Хим. артиллерия Завета", "hp": 60, "dmg": 18, "speed": 3.5, "range": 20, "attack_cooldown": 2.4, "cost": 24, "hire_time": 5, "counter_class": 2, "size": 1.1, "splash_radius": 2},
+				"defender": {"display_name": "Защитник Завета", "hp": 200, "dmg": 10, "speed": 3, "cost": 26, "hire_time": 5, "counter_class": 0, "size": 1.3}
+			},
+			"buildings": {
+				"production": {"display_name": "Химический комплекс", "cost_gold": 120, "cost_ore": 30, "build_time": 12, "hp_bonus": 40, "income_ore": 0.4, "cap_add": 20},
+				"defense": {"display_name": "Серный редут", "cost_gold": 90, "cost_ore": 20, "build_time": 8, "hp_bonus": 85}
+			},
+			"planned": ["resource", "incubator", "tech", "command"]
+		}
+	}
+}

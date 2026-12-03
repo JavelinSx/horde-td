@@ -1,0 +1,15 @@
+{
+	"schema_version": 1,
+	"towers": {
+		"arrow": {
+			"hp": 100.0, "dmg": 6.0, "range": 18.0, "cooldown": 0.8,
+			"cost_gold": 80, "cost_ore": 0, "splash": 0.0, "max_level": 3,
+			"melee_capacity": 20, "footprint": 2.0
+		},
+		"cannon": {
+			"hp": 150.0, "dmg": 12.0, "range": 16.0, "cooldown": 2.0,
+			"cost_gold": 150, "cost_ore": 30, "splash": 4.0, "max_level": 3,
+			"melee_capacity": 20, "footprint": 3.0
+		}
+	}
+}

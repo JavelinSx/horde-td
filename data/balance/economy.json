@@ -1,0 +1,17 @@
+{
+	"schema_version": 1,
+	"start_gold": 260.0,
+	"start_ore": 30.0,
+	"start_income": 3.0,
+	"capture_income": 3.0,
+	"garrison_cap": 150,
+	"scout_cost": 20.0,
+	"transfer_delay": 4.0,
+	"repair_hp_cost": 40.0,
+	"repair_hp_amount": 60.0,
+	"repair_ruin_gold": 50.0,
+	"repair_ruin_ore": 10.0,
+	"upgrade_cost_mult": 1.0,
+	"sell_refund": 0.5,
+	"hire_cost_mult": 1.0
+}

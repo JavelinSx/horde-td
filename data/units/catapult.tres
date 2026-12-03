@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="UnitDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/unit_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "catapult"
+display_name = "Катапульты"
+hp = 40.0
+dmg = 25.0
+speed = 3.0
+attack_range = 20.0
+attack_cd = 3.0
+cost_gold = 40
+hire_time = 5.0
+counter_class = 1
+siege = true

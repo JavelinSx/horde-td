@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="BuildingDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/building_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "market"
+display_name = "Рынок"
+cost_gold = 90
+cost_ore = 15
+build_time = 8.0
+hp_bonus = 0.0
+income_gold = 1.0
+income_ore = 0.0
+hire_type = ""
+cap_add = 0
+max_level = 3

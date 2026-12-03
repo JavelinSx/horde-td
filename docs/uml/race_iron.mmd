@@ -1,0 +1,88 @@
+---
+title: Железная раса (Грозовые Кланы) — юниты и здания
+---
+classDiagram
+    direction LR
+    class Iron {
+        <<race>>
+        +ветвь : железная
+        +фракция : Грозовые Кланы
+        +метаболизм : анаэробный железный
+        +форма : тяжёлая, кристаллическая
+        +материал : минерал + органика
+        +производство : медленный минерализованный рост
+        +защита : магнитные поля
+        +силуэт : живая геология
+    }
+    note for Iron "Архитектура: смесь живого организма, кристалла и геологической формации;<br>сооружения постепенно минерализуются. Важно: не металл и не робототехника.<br>Единый язык: strong low-poly, 1500–3000 полигонов крупные здания,<br>1000–2000 оборонительные, 500–1000 юниты, видимые фасетки,<br>flat-shading, минимум микродеталей, без фотореализма."
+    %% Внешность строго по master-изображению (out/concepts/masters/iron.png)
+    note for Iron "MASTER LOOK: MINIMALISM FIRST - very low polygon count, large clean flat facets,<br>flat shading, only two simple materials, strong readable silhouette,<br>no micro-detail, no textures, no ornaments beyond the reference.<br>Appearance exactly as in the master image: tall lean predatory humanoid<br>of sharp storm-gold brass facets over a dark gunmetal charcoal underlayer;<br>crown of branching lightning-bolt dark spikes radiating from head, shoulders and back;<br>wide fanged maw with triangular teeth and no visible eyes; long arms ending<br>in three talons; spiky reverse-jointed legs; palette only storm-gold and gunmetal;<br>plain cream background."
+
+    %% Юниты: ролевой набор (пехота / танк / спец / осадный)
+    class IronInfantry {
+        <<unit>>
+        +роль : пехота
+        +полигоны : 500–1000
+    }
+    class IronTank {
+        <<unit>>
+        +роль : танк
+        +полигоны : 500–1000
+    }
+    class IronMagnetic {
+        <<unit>>
+        +роль : спец / магнитный
+        +полигоны : 500–1000
+    }
+    class IronSiege {
+        <<unit>>
+        +роль : осадный гигант
+        +полигоны : 500–1000
+    }
+    note for IronInfantry "Alien infantry organism evolved in an iron-rich ocean world, carbon-water based biology,<br>anaerobic iron metabolism, mineralized biological tissues containing iron compounds,<br>asymmetrical compact body, four sturdy limbs,<br>natural iron-rich plates grown directly from living tissue,<br>dark organic core visible between mineral structures, magnetic sensory organs,<br>no mechanical components, no robot appearance, no humanoid anatomy,<br>believable evolutionary biology.<br>Strong low-poly game art, approximately 500–1000 polygons,<br>large angular mineral-organic forms, clearly visible polygon facets,<br>flat-shaded surfaces, simplified geometry, minimal micro-detail,<br>no photorealism, no conventional metal armor, no machinery,<br>stylized scientifically plausible alien lifeform, strong readable RTS silhouette,<br>full body, isolated clean background."
+    note for IronTank "Massive alien armored organism evolved in an iron-rich ocean world,<br>carbon-water based biology, anaerobic iron metabolism, enormous mineralized tissues,<br>six massive supporting limbs, extremely thick iron-rich biological plates,<br>buried central organs, heavy low body, natural crushing appendages,<br>magnetic sensory structures,<br>capable of absorbing and incorporating dissolved minerals into its body,<br>no mechanical armor, no robot appearance.<br>Strong low-poly game art, approximately 500–1000 polygons, huge angular mineral structures,<br>large polygonal plates, clearly visible facets, flat-shaded appearance,<br>minimal micro-detail, no photorealistic metal, no machinery,<br>stylized but physically plausible alien biology, extremely heavy RTS unit silhouette,<br>full body, isolated clean background."
+    note for IronMagnetic "Alien electromagnetic combat organism evolved in an iron-rich ocean world,<br>carbon-water based biology, anaerobic iron metabolism,<br>elongated mineral-organic body, several articulated limbs,<br>large iron-rich magnetic organs surrounding the central body,<br>layered biological structures capable of generating strong localized magnetic fields,<br>asymmetric sensory structures,<br>no mechanical technology, no artificial weapon, no robot appearance,<br>believable evolutionary biology.<br>Strong low-poly game art, approximately 500–1000 polygons, unusual angular silhouette,<br>large geometric mineral-organic structures, clearly visible polygon facets,<br>flat shading, minimal surface detail, no photorealism, no machinery,<br>scientifically plausible alien organism, distinctive RTS specialist silhouette,<br>full body, isolated clean background."
+    note for IronSiege "Enormous alien siege organism evolved in an iron-rich ocean world,<br>carbon-water based biology, anaerobic iron metabolism, colossal mineral-organic body,<br>eight massive supporting limbs,<br>enormous hardened iron-rich biological structure forming a natural siege apparatus,<br>internal pressure chambers, magnetic organs, extremely slow movement,<br>capable of launching dense mineral projectiles using biological pressure,<br>no mechanical machinery, no artificial armor, believable evolutionary biology.<br>Strong low-poly game art, approximately 500–1000 polygons, colossal angular anatomical forms,<br>massive mineral structures, clearly visible polygon facets, flat-shaded surfaces,<br>simplified geometry, minimal micro-detail, no photorealism, no mechanical technology,<br>scientifically plausible alien organism, gigantic unmistakable RTS siege silhouette,<br>full body, isolated clean background."
+
+    %% Здания: собственная архитектура, не увеличенные юниты
+    class IronProduction {
+        <<building>>
+        +роль : производство
+        +полигоны : 1500–3000
+    }
+    class IronDefense {
+        <<building>>
+        +роль : оборона
+        +полигоны : 1000–2000
+    }
+    note for IronProduction "Enormous alien biological production structure evolved in an iron-rich ocean world,<br>carbon-water based life, anaerobic iron metabolism,<br>colossal mineral-organic architecture,<br>thick iron-rich biological walls grown directly from living tissue,<br>multiple chambers producing new organisms,<br>magnetic organs embedded throughout the structure,<br>crystalline mineral growths forming structural supports,<br>dark organic tissue visible between mineral layers, slow continuous biological construction,<br>no mechanical machinery, no metal factory, no robot parts, believable evolutionary biology.<br>Strong low-poly game art, approximately 1500–3000 polygons,<br>huge angular mineral-organic forms, large polygonal surfaces, clearly visible facets,<br>flat-shaded appearance, simplified geometry, minimal micro-detail,<br>no photorealism, no conventional metal materials, no machinery,<br>scientifically plausible alien architecture,<br>monumental RTS production building silhouette, full structure visible, isolated clean background."
+    note for IronDefense "Massive alien biological defensive structure evolved in an iron-rich ocean world,<br>carbon-water based biology, anaerobic iron metabolism,<br>natural fortress grown from mineralized living tissue,<br>thick overlapping iron-rich biological plates, tall angular crystalline structures,<br>central magnetic organ, several defensive openings between mineral layers,<br>electromagnetic field generation,<br>deep biological roots anchoring the structure into the ground,<br>no mechanical components, no robot appearance, no artificial metal armor,<br>believable evolutionary architecture.<br>Strong low-poly game art, approximately 1000–2000 polygons,<br>massive angular mineral-organic geometry, clearly visible polygon facets,<br>flat-shaded surfaces, large simple structures, minimal micro-detail,<br>no photorealism, no conventional metal tower, no machinery,<br>scientifically plausible alien lifeform architecture,<br>imposing RTS defensive structure silhouette, full structure visible, isolated clean background."
+
+    %% Задел: слой 3–4 дополнительных зданий (промты будут добавлены позже)
+    class IronResource {
+        <<planned>>
+        +роль : ресурсное
+    }
+    class IronIncubator {
+        <<planned>>
+        +роль : казарма / инкубатор
+    }
+    class IronTech {
+        <<planned>>
+        +роль : технологический центр
+    }
+    class IronCommand {
+        <<planned>>
+        +роль : главное / командный центр
+    }
+
+    Iron *-- IronInfantry
+    Iron *-- IronTank
+    Iron *-- IronMagnetic
+    Iron *-- IronSiege
+    Iron *-- IronProduction
+    Iron *-- IronDefense
+    Iron *-- IronResource
+    Iron *-- IronIncubator
+    Iron *-- IronTech
+    Iron *-- IronCommand

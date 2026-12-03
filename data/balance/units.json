@@ -1,0 +1,76 @@
+{
+	"schema_version": 1,
+	"sim": {
+		"player_aggro": 9.0,
+		"enemy_aggro": 7.0,
+		"sep_strength": 4.0,
+		"sep_radius_factor": 0.62,
+		"melee_contact_factor": 0.9,
+		"melee_contact_pad": 0.15,
+		"attack_cd": 0.9,
+		"combat_aggro_bonus": 6.0,
+		"castle_radius": 10.0,
+		"castle_dmg": 2.0,
+		"base_size": 0.9,
+		"min_size": 0.3,
+		"base_count": 60.0,
+		"counter_matrix": [
+			[1.0, 0.7, 1.0, 1.4],
+			[1.4, 1.0, 0.7, 1.0],
+			[1.0, 1.5, 1.0, 0.7],
+			[0.7, 1.0, 1.6, 1.0]
+		]
+	},
+	"units": {
+		"warrior": {
+			"hp": 60.0, "dmg": 8.0, "hitbox_radius": 0.9, "aggro_radius": -1.0, "separation_radius": -1.0,
+			"speed": 6.0, "range": 0.0, "attack_cooldown": 0.9, "counter_class": 0, "cost": 10,
+			"hire_time": 2.0, "size": 0.9, "projectile_speed": 30.0, "splash_radius": 0.0, "siege": false
+		},
+		"grunt": {
+			"hp": 30.0, "dmg": 5.0, "hitbox_radius": 0.9, "aggro_radius": -1.0, "separation_radius": -1.0,
+			"speed": 4.5, "range": 0.0, "attack_cooldown": 0.9, "counter_class": 0, "cost": 10,
+			"hire_time": 2.0, "size": 0.9, "projectile_speed": 30.0, "splash_radius": 0.0, "siege": false
+		},
+		"archer": {
+			"hp": 40.0, "dmg": 6.0, "hitbox_radius": 0.9, "aggro_radius": -1.0, "separation_radius": -1.0,
+			"speed": 5.5, "range": 14.0, "attack_cooldown": 0.9, "counter_class": 1, "cost": 15,
+			"hire_time": 2.5, "size": 0.9, "projectile_speed": 30.0, "splash_radius": 0.0, "siege": false
+		},
+		"cavalry": {
+			"hp": 80.0, "dmg": 10.0, "hitbox_radius": 0.9, "aggro_radius": -1.0, "separation_radius": -1.0,
+			"speed": 9.0, "range": 0.0, "attack_cooldown": 0.9, "counter_class": 2, "cost": 25,
+			"hire_time": 3.5, "size": 0.9, "projectile_speed": 30.0, "splash_radius": 0.0, "siege": false
+		},
+		"spearman": {
+			"hp": 70.0, "dmg": 9.0, "hitbox_radius": 0.9, "aggro_radius": -1.0, "separation_radius": -1.0,
+			"speed": 5.5, "range": 0.0, "attack_cooldown": 0.9, "counter_class": 3, "cost": 12,
+			"hire_time": 2.2, "size": 0.9, "projectile_speed": 30.0, "splash_radius": 0.0, "siege": false
+		},
+		"knight": {
+			"hp": 100.0, "dmg": 12.0, "hitbox_radius": 0.9, "aggro_radius": -1.0, "separation_radius": -1.0,
+			"speed": 8.0, "range": 0.0, "attack_cooldown": 0.9, "counter_class": 2, "cost": 30,
+			"hire_time": 4.0, "size": 0.9, "projectile_speed": 30.0, "splash_radius": 0.0, "siege": false
+		},
+		"golem": {
+			"hp": 150.0, "dmg": 14.0, "hitbox_radius": 0.9, "aggro_radius": -1.0, "separation_radius": -1.0,
+			"speed": 3.5, "range": 0.0, "attack_cooldown": 0.9, "counter_class": 0, "cost": 35,
+			"hire_time": 4.5, "size": 0.9, "projectile_speed": 30.0, "splash_radius": 0.0, "siege": false
+		},
+		"berserk": {
+			"hp": 60.0, "dmg": 16.0, "hitbox_radius": 0.9, "aggro_radius": -1.0, "separation_radius": -1.0,
+			"speed": 7.0, "range": 0.0, "attack_cooldown": 0.9, "counter_class": 0, "cost": 28,
+			"hire_time": 3.5, "size": 0.9, "projectile_speed": 30.0, "splash_radius": 0.0, "siege": false
+		},
+		"necromancer": {
+			"hp": 35.0, "dmg": 10.0, "hitbox_radius": 0.9, "aggro_radius": -1.0, "separation_radius": -1.0,
+			"speed": 5.0, "range": 16.0, "attack_cooldown": 0.9, "counter_class": 1, "cost": 32,
+			"hire_time": 4.0, "size": 0.9, "projectile_speed": 30.0, "splash_radius": 0.0, "siege": false
+		},
+		"catapult": {
+			"hp": 40.0, "dmg": 25.0, "hitbox_radius": 0.9, "aggro_radius": -1.0, "separation_radius": -1.0,
+			"speed": 3.0, "range": 20.0, "attack_cooldown": 3.0, "counter_class": 1, "cost": 40,
+			"hire_time": 5.0, "size": 0.9, "projectile_speed": 20.0, "splash_radius": 0.0, "siege": true
+		}
+	}
+}

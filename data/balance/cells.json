@@ -1,0 +1,27 @@
+{
+	"schema_version": 1,
+	"defaults": {
+		"outpost_count_range": [1, 3],
+		"outpost_garrison_range": [6, 12],
+		"fortress_chance": 0.25
+	},
+	"starting_wars": [],
+	"biomes": {
+		"land": {
+			"tree_threshold": 0.62, "tree_probability": 0.6,
+			"rock_threshold": 0.74, "rock_probability": 0.48,
+			"rivers_min": 1, "rivers_max": 2
+		},
+		"shore": {
+			"tree_threshold": 0.72, "tree_probability": 0.4,
+			"rock_threshold": 0.82, "rock_probability": 0.3,
+			"rivers_min": 2, "rivers_max": 3
+		},
+		"ruin": {
+			"tree_threshold": 0.8, "tree_probability": 0.25,
+			"rock_threshold": 0.55, "rock_probability": 0.65,
+			"rivers_min": 1, "rivers_max": 1
+		}
+	},
+	"cells": {}
+}

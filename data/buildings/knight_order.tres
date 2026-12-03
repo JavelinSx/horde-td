@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="BuildingDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/building_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "knight_order"
+display_name = "Орден рыцарей"
+cost_gold = 160
+cost_ore = 30
+build_time = 14.0
+hp_bonus = 20.0
+income_gold = 0.0
+income_ore = 0.0
+hire_type = "knight"
+cap_add = 15
+max_level = 3
+race_limit = 0

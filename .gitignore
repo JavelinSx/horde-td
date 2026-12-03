@@ -1,0 +1,21 @@
+# Godot cache / imports
+.godot/
+
+# Скриншоты и QA-выхлоп
+.shots/
+tools/out/
+
+# Junction-указатели на соседние папки-сессии (НЕ коммитить чужое содержимое)
+tools/comfyui/
+tools/maps/
+tools/terrain_sandbox/
+tools/asset_downloads/
+tools/level_editor/
+tools/tts/
+
+# Локальные настройки сессий Qwen
+.qwen/
+
+# Временное
+*.tmp
+*.bak

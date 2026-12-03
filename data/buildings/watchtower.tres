@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="BuildingDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/building_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "watchtower"
+display_name = "Дозорная"
+cost_gold = 60
+cost_ore = 10
+build_time = 6.0
+hp_bonus = 40.0
+income_gold = 0.0
+income_ore = 0.0
+hire_type = ""
+cap_add = 0
+max_level = 3

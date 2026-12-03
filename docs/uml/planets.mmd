@@ -1,0 +1,70 @@
+---
+title: Планеты (задел будущих миров) — окружение с промтами
+---
+classDiagram
+    direction LR
+    note "Будущие типы планет/миров: промты окружения в note for классов.<br>Текущие биомы игры: OCEAN / SHORE / LAND / RUIN (PlanetSurface) — эти 8 миров<br>пока задел, маппинг на биомы/расы будет отдельным решением.<br>Единый язык окружения: strong low-poly, крупные чистые геометрические формы,<br>видимые фасетки, flat-shading, читаемая растительность, без фотореализма,<br>без существ/зданий/искусственных объектов; границы рельефа — природные."
+
+    class Arid {
+        <<planet>>
+        +id : ARID
+        +тип : каменная пустыня
+        +статус : задел
+    }
+    note for Arid "Alien rocky desert landscape, sparse alien succulent plants with thick fan-shaped leaves,<br>enormous natural stone arches, isolated towering rock pillars, small thorny alien bushes,<br>sand dunes, massive weathered boulders, deep dry riverbeds,<br>wide canyons and long natural rock walls forming terrain boundaries.<br>Strong low-poly game art, large clean geometric shapes, clearly visible polygon facets,<br>flat shading, simple readable vegetation, stylized alien nature, RTS environment,<br>no creatures, no buildings, no structures, no artificial objects, no photorealism."
+
+    class Sulfara {
+        <<planet>>
+        +id : SULFARA
+        +тип : вулканическая
+        +статус : задел
+    }
+    note for Sulfara "Alien volcanic landscape, sparse yellow and orange alien plants,<br>low mushroom-shaped vegetation, black basalt boulders, large sulfur crystal formations,<br>cracked volcanic ground, lava channels,<br>deep geological fissures and massive volcanic ridges forming natural terrain boundaries.<br>Strong low-poly game art, large angular geometric shapes, clearly visible polygon facets,<br>flat shading, simple readable vegetation, stylized alien nature, RTS environment,<br>no creatures, no buildings, no structures, no artificial objects, no photorealism."
+
+    class Hydra {
+        <<planet>>
+        +id : HYDRA
+        +тип : открытые луга
+        +статус : задел
+    }
+    note for Hydra "Alien open grassland, tall thin alien grass, large fan-shaped plants,<br>sparse translucent membrane bushes, smooth rounded stone formations, gentle hills,<br>deep canyons, wide depressions and winding rivers forming natural terrain boundaries.<br>Strong low-poly game art, large simple geometric shapes, clearly visible polygon facets,<br>flat shading, minimal vegetation detail, stylized alien nature, RTS environment,<br>no creatures, no buildings, no structures, no artificial objects, no photorealism."
+
+    class Ferrum {
+        <<planet>>
+        +id : FERRUM
+        +тип : железно-минеральная
+        +статус : задел
+    }
+    note for Ferrum "Alien mineral landscape, dark thick-stemmed alien plants, rusty red low bushes,<br>enormous iron-rich crystals, metallic-looking rock formations, dark mineral boulders,<br>deep cracks, magnetic stone ridges and mineral channels forming natural terrain boundaries.<br>Strong low-poly game art, massive angular geometric shapes, clearly visible polygon facets,<br>flat shading, simple readable vegetation, stylized alien nature, RTS environment,<br>no creatures, no buildings, no structures, no artificial objects, no photorealism."
+
+    class Thalass {
+        <<planet>>
+        +id : THALASS
+        +тип : океаническая
+        +статус : задел
+    }
+    note for Thalass "Alien underwater landscape, enormous ribbon-shaped aquatic plants,<br>tall flowing alien seaweed, giant fan-shaped underwater vegetation,<br>low coral-like plant colonies, massive rounded rock formations,<br>colorful underwater mineral growths, deep ocean trenches,<br>underwater canyons and extensive rocky reefs forming natural terrain boundaries.<br>Strong low-poly game art, large clean geometric shapes, clearly visible polygon facets,<br>flat shading, simple readable vegetation, stylized alien nature, RTS environment,<br>no creatures, no buildings, no structures, no artificial objects, no photorealism."
+
+    class Neris {
+        <<planet>>
+        +id : NERIS
+        +тип : болотная
+        +статус : задел
+    }
+    note for Neris "Alien swamp landscape, tall alien reeds with broad leaves,<br>large floating plant platforms, low aquatic bushes, smooth rounded boulders,<br>isolated rocky islands, shallow water,<br>wide rivers, swamp channels and deep wetlands forming natural terrain boundaries.<br>Strong low-poly game art, large clean geometric shapes, clearly visible polygon facets,<br>flat shading, simple readable vegetation, stylized alien nature, RTS environment,<br>no creatures, no buildings, no structures, no artificial objects, no photorealism."
+
+    class Crystallia {
+        <<planet>>
+        +id : CRYSTALLIA
+        +тип : кристаллическая
+        +статус : задел
+    }
+    note for Crystallia "Alien crystalline landscape, sparse low plants with sharp geometric leaves,<br>giant crystal trees, clusters of colorful mineral crystals, enormous angular boulders,<br>crystalline walls,<br>deep geological fractures and narrow passages between massive rock formations forming natural terrain boundaries.<br>Strong low-poly game art, large angular geometric shapes, clearly visible polygon facets,<br>flat shading, simple readable vegetation, stylized alien nature, RTS environment,<br>no creatures, no buildings, no structures, no artificial objects, no photorealism."
+
+    class Cryos {
+        <<planet>>
+        +id : CRYOS
+        +тип : frozen / ледяная
+        +статус : задел
+    }
+    note for Cryos "Alien frozen landscape, dark low alien plants with needle-shaped leaves,<br>translucent frozen vegetation, sparse icy bushes, enormous ice boulders,<br>frozen mineral formations,<br>deep ice ravines, frozen rivers and steep snow-covered ridges forming natural terrain boundaries.<br>Strong low-poly game art, large clean geometric shapes, clearly visible polygon facets,<br>flat shading, simple readable vegetation, stylized alien nature, RTS environment,<br>no creatures, no buildings, no structures, no artificial objects, no photorealism."

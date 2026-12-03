@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="TowerDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/tower_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "cannon"
+display_name = "Пушка"
+cost_gold = 150
+cost_ore = 30
+attack_range = 16.0
+dmg = 12.0
+cd = 2.0
+splash = 4.0
+max_level = 3

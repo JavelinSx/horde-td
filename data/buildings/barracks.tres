@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="BuildingDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/building_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "barracks"
+display_name = "Казармы"
+cost_gold = 100
+cost_ore = 20
+build_time = 10.0
+hp_bonus = 0.0
+income_gold = 0.0
+income_ore = 0.0
+hire_type = "warrior"
+cap_add = 40
+max_level = 3

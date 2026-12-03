@@ -1,0 +1,88 @@
+---
+title: Водородная раса (Стальной Рой) — юниты и здания
+---
+classDiagram
+    direction LR
+    class Hydrogen {
+        <<race>>
+        +ветвь : водородная
+        +фракция : Стальной Рой
+        +метаболизм : медленный эффективный
+        +форма : лёгкая, полая
+        +материал : мембраны
+        +производство : инкубаторы / резервуары
+        +защита : давление / газ
+        +силуэт : пузырь / мембрана
+    }
+    note for Hydrogen "Архитектура: лёгкие «пузырчатые» конструкции, большие внутренние камеры,<br>рост постепенный, энергия не тратится зря.<br>Единый язык: strong low-poly, 1500–3000 полигонов крупные здания,<br>1000–2000 оборонительные, 500–1000 юниты, видимые фасетки,<br>flat-shading, минимум микродеталей, без фотореализма."
+    %% Внешность строго по master-изображению (out/concepts/masters/hydrogen.png)
+    note for Hydrogen "MASTER LOOK: MINIMALISM FIRST - very low polygon count, large clean flat facets,<br>flat shading, only three simple materials, strong readable silhouette,<br>no micro-detail, no textures, no ornaments beyond the reference.<br>Appearance exactly as in the master image: bulky gorilla-like brute<br>with very long arms and short legs; blue-grey faceted rock-metal skin;<br>small blocky head with glowing cyan eyes and dark muzzle; large sand-beige tan<br>armor plates over torso and limbs with dark gunmetal joints; octagonal pale-blue<br>transparent fluid panels inset in shoulders, forearms, thighs and shins;<br>big blocky hands; palette only blue-grey, sand-beige and pale blue glass;<br>plain cream background."
+
+    %% Юниты: ролевой набор (пехота / поддержка / разведчик / живучий танк)
+    class HydInfantry {
+        <<unit>>
+        +роль : пехота
+        +полигоны : 500–1000
+    }
+    class HydRegenerator {
+        <<unit>>
+        +роль : спец / регенератор
+        +полигоны : 500–1000
+    }
+    class HydScout {
+        <<unit>>
+        +роль : разведчик
+        +полигоны : 500–1000
+    }
+    class HydHeavy {
+        <<unit>>
+        +роль : танк / регенерирующий
+        +полигоны : 500–1000
+    }
+    note for HydInfantry "Alien organism evolved on a hydrogen-rich world, carbon-water based biology,<br>extremely slow and efficient metabolism, lightweight elongated body,<br>four thin articulated limbs,<br>large internal energy-storage chamber visible beneath semi-translucent tissue,<br>flexible support structures, distributed sensory organs, natural defensive appendages,<br>no humanoid anatomy, believable alien physiology.<br>Strong low-poly game art, approximately 500–1000 polygons, elegant geometric anatomy,<br>large simple forms, clearly visible polygon facets, flat-shaded appearance,<br>minimal surface detail, no photorealism, no mechanical elements,<br>stylized but scientifically plausible alien creature, readable RTS infantry silhouette,<br>full body, isolated clean background."
+    note for HydRegenerator "Large alien support organism evolved on a hydrogen-rich planet, carbon-water based biology,<br>extremely efficient metabolism,<br>soft elongated body surrounding a huge internal biochemical reservoir,<br>multiple thin articulated limbs,<br>numerous biological conduits connecting the central organ to surrounding organisms,<br>specialized regenerative tissue,<br>capable of transferring stored chemical energy and repairing nearby organisms,<br>no humanoid anatomy, no technology.<br>Strong low-poly game art, approximately 500–1000 polygons, unusual organic geometry,<br>large smooth polygonal volumes, clearly visible facets, flat shading,<br>minimal micro-detail, no photorealism, no machinery, physically plausible alien biology,<br>distinctive RTS support-unit silhouette, full body, isolated clean background."
+    note for HydScout "Lightweight alien reconnaissance organism evolved on a hydrogen-rich world,<br>carbon-water based biology, extremely low energy consumption, long flexible body,<br>six extremely thin articulated limbs, enlarged sensory membranes,<br>large internal hydrogen-storage chamber, minimal muscle mass,<br>designed for long-distance movement and survival without food,<br>no humanoid anatomy, believable evolutionary adaptation.<br>Strong low-poly game art, approximately 500–1000 polygons, thin elegant geometric silhouette,<br>clearly visible polygon facets, flat-shaded surfaces, minimal detail,<br>no photorealism, no mechanical technology, strange but physically plausible alien biology,<br>highly recognizable RTS scout unit, full body, isolated clean background."
+    note for HydHeavy "Large resilient alien combat organism evolved on a hydrogen-rich planet,<br>carbon-water based biology, extremely efficient metabolism, broad flexible body,<br>six powerful limbs, multiple internal energy reservoirs, thick regenerative tissue,<br>layered biological structures capable of rapidly repairing damage,<br>protected central organs, slow deliberate movement,<br>no humanoid anatomy, no armor, believable biological evolution.<br>Strong low-poly game art, approximately 500–1000 polygons, large organic geometric masses,<br>clearly visible polygon facets, flat shading, simplified anatomy,<br>minimal micro-detail, no photorealism, no mechanical parts,<br>stylized scientifically plausible alien organism, massive resilient RTS silhouette,<br>full body, isolated clean background."
+
+    %% Здания: собственная архитектура, не увеличенные юниты
+    class HydProduction {
+        <<building>>
+        +роль : производство
+        +полигоны : 1500–3000
+    }
+    class HydDefense {
+        <<building>>
+        +роль : оборона
+        +полигоны : 1000–2000
+    }
+    note for HydProduction "Alien biological production structure evolved on a hydrogen-rich world,<br>carbon-water based life, extremely efficient slow metabolism,<br>enormous elongated organic structure built around several internal energy-storage chambers,<br>translucent biological membranes, large sealed chemical reservoirs,<br>thin articulated support structures, multiple incubation chambers,<br>narrow conduits transferring stored chemical energy through the structure,<br>slow continuous organism production,<br>no machinery, no metal factory, no human architecture, believable alien biology.<br>Strong low-poly game art, approximately 1500–3000 polygons, large simple geometric volumes,<br>translucent-looking but solid biological surfaces, clearly visible polygon facets,<br>flat-shaded appearance, minimal micro-detail, no photorealism, no mechanical technology,<br>elegant strange scientifically plausible alien architecture,<br>distinctive RTS production building silhouette, full structure visible, isolated clean background."
+    note for HydDefense "Alien biological defensive structure from a hydrogen-rich world, carbon-water based life,<br>slow efficient metabolism, tall lightweight organic structure,<br>large internal pressure chamber,<br>flexible biological membranes stretched between angular support structures,<br>several sensory organs detecting approaching organisms,<br>compressed gas defensive mechanism,<br>thickened biological core protected inside the structure,<br>no mechanical weapon, no metal tower, no human architecture, believable evolutionary design.<br>Strong low-poly game art, approximately 1000–2000 polygons, tall unusual geometric silhouette,<br>large clean surfaces, clearly visible polygon facets, flat-shaded appearance,<br>minimal surface detail, no photorealism, no machinery,<br>stylized physically plausible alien biology, distinctive RTS defensive structure,<br>full structure visible, isolated clean background."
+
+    %% Задел: слой 3–4 дополнительных зданий (промты будут добавлены позже)
+    class HydResource {
+        <<planned>>
+        +роль : ресурсное
+    }
+    class HydIncubator {
+        <<planned>>
+        +роль : казарма / инкубатор
+    }
+    class HydTech {
+        <<planned>>
+        +роль : технологический центр
+    }
+    class HydCommand {
+        <<planned>>
+        +роль : главное / командный центр
+    }
+
+    Hydrogen *-- HydInfantry
+    Hydrogen *-- HydRegenerator
+    Hydrogen *-- HydScout
+    Hydrogen *-- HydHeavy
+    Hydrogen *-- HydProduction
+    Hydrogen *-- HydDefense
+    Hydrogen *-- HydResource
+    Hydrogen *-- HydIncubator
+    Hydrogen *-- HydTech
+    Hydrogen *-- HydCommand

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="UnitDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/unit_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "berserk"
+display_name = "Берсерки"
+hp = 60.0
+dmg = 16.0
+speed = 7.0
+attack_range = 0.0
+cost_gold = 28
+hire_time = 3.5
+counter_class = 0

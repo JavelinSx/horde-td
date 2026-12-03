@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="BuildingDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/building_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "forge"
+display_name = "Кузня"
+cost_gold = 90
+cost_ore = 20
+build_time = 8.0
+hp_bonus = 0.0
+income_gold = 0.0
+income_ore = 0.5
+hire_type = ""
+cap_add = 0
+max_level = 3

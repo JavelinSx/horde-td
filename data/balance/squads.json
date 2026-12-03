@@ -1,0 +1,11 @@
+{
+	"schema_version": 1,
+	"size_options": [10, 30, 50, 100],
+	"sizes": {
+		"warrior": 30, "grunt": 50, "archer": 30, "cavalry": 10, "spearman": 30,
+		"knight": 10, "golem": 10, "berserk": 30, "necromancer": 10, "catapult": 10
+	},
+	"muster_time": 5.0,
+	"march_time": 8.0,
+	"melee_capacity_default": 20
+}

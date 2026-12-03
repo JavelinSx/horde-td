@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="UnitDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/unit_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "archer"
+display_name = "Лучники"
+hp = 40.0
+dmg = 6.0
+speed = 5.5
+attack_range = 14.0
+cost_gold = 15
+hire_time = 2.5
+counter_class = 1

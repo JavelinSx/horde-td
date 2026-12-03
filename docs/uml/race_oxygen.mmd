@@ -1,0 +1,88 @@
+---
+title: Кислородная раса (Шипастое Племя) — юниты и здания
+---
+classDiagram
+    direction LR
+    class Oxygen {
+        <<race>>
+        +ветвь : кислородная
+        +фракция : Шипастое Племя
+        +метаболизм : быстрый аэробный
+        +форма : высокая, ветвящаяся
+        +материал : органическая ткань
+        +производство : быстрый рост
+        +защита : давление / сжатый материал
+        +силуэт : живое дерево
+    }
+    note for Oxygen "Архитектура: лёгкие конструкции, интенсивный газообмен,<br>производство через органические фабрики. Здания частично живые,<br>но не «слизь»: форма вытекает из биологии ветви.<br>Единый язык: strong low-poly, 1500–3000 полигонов крупные здания,<br>1000–2000 оборонительные, 500–1000 юниты, видимые фасетки,<br>flat-shading, минимум микродеталей, без фотореализма."
+    %% Внешность строго по master-изображению (out/concepts/masters/oxygen.png)
+    note for Oxygen "MASTER LOOK: MINIMALISM FIRST - very low polygon count, large clean flat facets,<br>flat shading, only two simple materials, strong readable silhouette,<br>no micro-detail, no textures, no ornaments beyond the reference.<br>Appearance exactly as in the master image: tall lean hunched bipedal predator;<br>body core of exposed deep-scarlet striated muscle fibers;<br>bone-white ivory chitin plates and long curved spikes on skull, shoulders,<br>forearms, thighs and shins; elongated skull-like head with small fanged jaw<br>and dark eye socket; long arms with three-clawed hands and thin trailing red tendrils;<br>digitigrade spiky legs; palette only bone-white and scarlet; plain cream background."
+
+    %% Юниты: ролевой набор (пехота / танк / дальний бой / спец)
+    class OxyInfantry {
+        <<unit>>
+        +роль : пехота
+        +полигоны : 500–1000
+    }
+    class OxyHeavy {
+        <<unit>>
+        +роль : танк
+        +полигоны : 500–1000
+    }
+    class OxyRanged {
+        <<unit>>
+        +роль : дальний бой / охотник
+        +полигоны : 500–1000
+    }
+    class OxyAssault {
+        <<unit>>
+        +роль : спец / штурмовик
+        +полигоны : 500–1000
+    }
+    note for OxyInfantry "Alien infantry organism evolved on a high-oxygen world, carbon-water based biology,<br>extremely fast metabolism, lightweight aerodynamic body, four powerful running limbs,<br>compact biological core, enlarged respiratory membranes along the torso,<br>small forward sensory organs, natural biological weapons integrated into the forelimbs,<br>no humanoid anatomy, no armor, believable alien biomechanics.<br>Strong low-poly game art, approximately 500–1000 polygons, large clean geometric surfaces,<br>clearly visible polygonal facets, flat-shaded appearance, simplified anatomy,<br>minimal micro-detail, no photorealism, no realistic skin texture,<br>stylized but physically believable creature, highly readable RTS unit silhouette,<br>full body, neutral three-quarter pose, isolated clean background."
+    note for OxyHeavy "Large heavy alien organism from a high-oxygen world, carbon-water based biology,<br>extremely powerful aerobic metabolism, massive muscular torso, six weight-bearing limbs,<br>thick reinforced biological plates protecting vital organs,<br>large respiratory structures around the back, dense compact body,<br>natural crushing appendages, evolved to survive direct physical combat,<br>no humanoid anatomy, no mechanical armor, believable evolutionary biology.<br>Strong low-poly game art, approximately 500–1000 polygons, massive angular anatomical forms,<br>large polygonal muscle and armor structures, clearly visible facets, flat shading,<br>minimal surface detail, no photorealism, no mechanical parts,<br>stylized physically plausible alien creature, extremely readable heavy RTS silhouette,<br>full body, isolated clean background."
+    note for OxyRanged "Long-range predator organism evolved on a high-oxygen world, lightweight carbon-water biology,<br>extremely fast metabolism, elongated body, four thin articulated limbs,<br>large stabilizing respiratory membranes, highly developed sensory organs,<br>biological projectile organ integrated into the upper torso,<br>long-range attack through compressed biological material,<br>no humanoid anatomy, no technological weapon, believable evolutionary adaptation.<br>Strong low-poly game art, approximately 500–1000 polygons, elegant angular geometry,<br>elongated readable silhouette, clearly visible polygon facets, flat-shaded surfaces,<br>minimal biological detail, no photorealism, no mechanical technology,<br>stylized scientifically plausible alien creature, designed as a real-time RTS ranged unit,<br>full body, isolated clean background."
+    note for OxyAssault "Extremely fast alien assault organism from a high-oxygen planet, carbon-water based biology,<br>streamlined aerodynamic body, six lightweight running limbs, flexible spine,<br>enlarged respiratory membranes, reduced body mass,<br>powerful rear limbs for explosive acceleration, natural cutting appendages,<br>evolved specifically for rapid coordinated attacks,<br>no humanoid anatomy, no wings, no mechanical components, believable biological evolution.<br>Strong low-poly game art, approximately 500–1000 polygons, dynamic angular silhouette,<br>large simple geometric forms, clearly visible polygon facets, flat-shaded appearance,<br>minimal micro-detail, no photorealism, stylized physically believable alien biology,<br>designed for a real-time RTS, full body, isolated clean background."
+
+    %% Здания: собственная архитектура, не увеличенные юниты
+    class OxyProduction {
+        <<building>>
+        +роль : производство
+        +полигоны : 1500–3000
+    }
+    class OxyDefense {
+        <<building>>
+        +роль : оборона
+        +полигоны : 1000–2000
+    }
+    note for OxyProduction "Large biological production structure evolved from the architecture of a high-oxygen<br>carbon-water civilization, living organic factory, enormous central metabolic chamber,<br>several branching growth structures producing new organisms,<br>large respiratory membranes surrounding the structure,<br>open channels for intense oxygen exchange, multiple biological incubation chambers,<br>rapid-growth tissue, thin strong structural supports,<br>no humanoid architecture, no mechanical factory, no metal machinery,<br>no conventional doors or windows, believable alien biology and evolutionary engineering.<br>Strong low-poly game art, approximately 1500–3000 polygons, large clean geometric structures,<br>clearly visible polygon facets, flat-shaded surfaces, simplified biological architecture,<br>minimal micro-detail, no photorealism, no realistic textures,<br>stylized but physically believable alien structure,<br>recognizable RTS production building silhouette, full structure visible, isolated clean background."
+    note for OxyDefense "Alien biological defensive structure evolved on a high-oxygen world, carbon-water based life,<br>compact organic fortress, several thick biological pillars surrounding a central defensive organ,<br>large respiratory membranes, muscular tendons forming structural supports,<br>specialized pressure chambers launching compressed biological projectiles,<br>natural protective plates, roots anchoring the structure into the ground,<br>no mechanical technology, no metal tower, no human architecture, believable biological evolution.<br>Strong low-poly game art, approximately 1000–2000 polygons, large angular organic forms,<br>clearly visible polygon facets, flat shading, simplified geometry, minimal surface detail,<br>no photorealism, no sci-fi machinery, stylized physically plausible alien architecture,<br>unmistakable RTS defensive structure silhouette, full structure, isolated clean background."
+
+    %% Задел: слой 3–4 дополнительных зданий (промты будут добавлены позже)
+    class OxyResource {
+        <<planned>>
+        +роль : ресурсное
+    }
+    class OxyIncubator {
+        <<planned>>
+        +роль : казарма / инкубатор
+    }
+    class OxyTech {
+        <<planned>>
+        +роль : технологический центр
+    }
+    class OxyCommand {
+        <<planned>>
+        +роль : главное / командный центр
+    }
+
+    Oxygen *-- OxyInfantry
+    Oxygen *-- OxyHeavy
+    Oxygen *-- OxyRanged
+    Oxygen *-- OxyAssault
+    Oxygen *-- OxyProduction
+    Oxygen *-- OxyDefense
+    Oxygen *-- OxyResource
+    Oxygen *-- OxyIncubator
+    Oxygen *-- OxyTech
+    Oxygen *-- OxyCommand

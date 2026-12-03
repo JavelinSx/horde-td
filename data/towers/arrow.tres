@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="TowerDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/tower_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "arrow"
+display_name = "Стрелковая"
+cost_gold = 80
+cost_ore = 0
+attack_range = 18.0
+dmg = 6.0
+cd = 0.8
+splash = 0.0
+max_level = 3
